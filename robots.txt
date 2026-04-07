@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /
+
+Disallow: /form.html
+
+Sitemap: https://www.rankup.local/sitemap.xml
