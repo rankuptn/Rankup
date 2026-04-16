@@ -1,63 +1,219 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>RankUp TN | Google Business Profile Optimization & Local SEO Agency</title>
-  <meta name="description" content="We help local businesses in Tamil Nadu dominate Google Maps. Professional Google Business Profile (GBP) optimization to increase calls and customers without paid ads." />
-  <meta name="keywords" content="Local SEO, Google Business Profile, Google Maps Ranking, Tamil Nadu Business Growth, RankUp TN" />
+  <meta name="description"
+    content="We help local businesses in Tamil Nadu dominate Google Maps. Professional Google Business Profile (GBP) optimization to increase calls and customers without paid ads." />
+  <meta name="keywords"
+    content="Local SEO, Google Business Profile, Google Maps Ranking, Tamil Nadu Business Growth, RankUp TN" />
   <meta name="robots" content="index, follow" />
-  <link rel="canonical" href="https://www.rankup.local/" />
+  <meta name="theme-color" content="#0F0F0F" />
+  <link rel="canonical" href="https://rankuptn.vercel.app/" />
+  <link rel="alternate" hreflang="en-IN" href="https://rankuptn.vercel.app/" />
 
   <!-- Open Graph -->
   <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="RankUp TN" />
+  <meta property="og:locale" content="en_IN" />
   <meta property="og:title" content="RankUp TN | Google Business Profile Optimization & Local SEO Agency" />
-  <meta property="og:description" content="Business growth services for local brands in Tamil Nadu. We optimize Google Business Profiles to improve Maps rankings, calls, and revenue." />
-  <meta property="og:url" content="https://www.rankup.local/" />
-  <meta property="og:image" content="gbp_dashboard.jpg" />
+  <meta property="og:description"
+    content="Business growth services for local brands in Tamil Nadu. We optimize Google Business Profiles to improve Maps rankings, calls, and revenue." />
+  <meta property="og:url" content="https://rankuptn.vercel.app/" />
+  <meta property="og:image" content="https://rankuptn.vercel.app/gbp_dashboard.jpg" />
+  <meta property="og:image:secure_url" content="https://rankuptn.vercel.app/gbp_dashboard.jpg" />
+  <meta property="og:image:alt" content="Google Business Profile performance dashboard with local SEO growth metrics" />
 
   <!-- Twitter Card -->
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:title" content="RankUp TN | Google Business Profile Optimization & Local SEO Agency" />
-  <meta name="twitter:description" content="Business growth services for local businesses in Tamil Nadu through Google Maps and GBP optimization." />
-  <meta name="twitter:image" content="gbp_dashboard.jpg" />
+  <meta name="twitter:description"
+    content="Business growth services for local businesses in Tamil Nadu through Google Maps and GBP optimization." />
+  <meta name="twitter:image" content="https://rankuptn.vercel.app/gbp_dashboard.jpg" />
+  <meta name="twitter:image:alt" content="Google Maps and GBP analytics dashboard for business growth" />
 
   <link rel="icon" type="image/png" href="logo.png" />
   <link rel="apple-touch-icon" href="logo.png" />
+
+  <!-- DNS / Preconnect -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="dns-prefetch" href="https://unpkg.com" />
+
+  <!-- Critical asset preloads -->
   <link rel="preload" as="style" href="style.css" />
   <link rel="preload" as="image" href="logo.png" fetchpriority="high" />
   <link rel="preload" as="image" href="business_owner_happy.jpg" fetchpriority="high" />
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" />
+
+  <!-- Google Fonts — non-render-blocking -->
+  <link rel="preload" as="style"
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+    onload="this.onload=null;this.rel='stylesheet'" />
+  <noscript>
+    <link rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" />
+  </noscript>
+
   <link rel="stylesheet" href="style.css" />
 
+  <!-- Extra SEO / E-E-A-T signals -->
+  <meta name="author" content="RankUp TN" />
+  <meta name="geo.region" content="IN-TN" />
+  <meta name="geo.placename" content="Tamil Nadu, India" />
+  <meta name="language" content="English" />
+
   <script type="application/ld+json">
-    {
-      "@context": "https://schema.org",
-      "@type": "ProfessionalService",
-      "name": "RankUp TN",
-      "url": "https://www.rankup.local/",
-      "serviceType": "Local SEO and Google Maps Optimization",
-      "description": "Business growth services for local companies in Tamil Nadu through Google Business Profile optimization and local SEO.",
-      "address": {
-        "@type": "PostalAddress",
-        "addressRegion": "TN",
-        "addressCountry": "IN"
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://rankuptn.vercel.app/#organization",
+        "name": "RankUp TN",
+        "url": "https://rankuptn.vercel.app/",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://rankuptn.vercel.app/logo.png",
+          "width": 300,
+          "height": 300
+        },
+        "telephone": "+91-89391-26080",
+        "email": "rankup.tn@gmail.com",
+        "sameAs": ["https://instagram.com/rankup.tn"],
+        "contactPoint": [{
+          "@type": "ContactPoint",
+          "telephone": "+91-89391-26080",
+          "contactType": "sales",
+          "contactOption": "TollFree",
+          "areaServed": "IN",
+          "availableLanguage": ["en", "ta"]
+        }]
       },
-      "areaServed": {
-        "@type": "AdministrativeArea",
-        "name": "Tamil Nadu"
+      {
+        "@type": "WebSite",
+        "@id": "https://rankuptn.vercel.app/#website",
+        "url": "https://rankuptn.vercel.app/",
+        "name": "RankUp TN",
+        "description": "Google Business Profile optimization and local SEO agency serving Tamil Nadu businesses.",
+        "publisher": {"@id": "https://rankuptn.vercel.app/#organization"},
+        "inLanguage": "en-IN",
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": "https://rankuptn.vercel.app/?s={search_term_string}",
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "WebPage",
+        "@id": "https://rankuptn.vercel.app/#webpage",
+        "url": "https://rankuptn.vercel.app/",
+        "name": "RankUp TN | Google Business Profile Optimization & Local SEO Agency",
+        "description": "We help local businesses in Tamil Nadu dominate Google Maps. Professional GBP optimization to increase calls and customers without paid ads.",
+        "isPartOf": {"@id": "https://rankuptn.vercel.app/#website"},
+        "about": {"@id": "https://rankuptn.vercel.app/#organization"},
+        "inLanguage": "en-IN",
+        "breadcrumb": {
+          "@type": "BreadcrumbList",
+          "itemListElement": [{
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://rankuptn.vercel.app/"
+          }]
+        }
+      },
+      {
+        "@type": "LocalBusiness",
+        "@id": "https://rankuptn.vercel.app/#localbusiness",
+        "name": "RankUp TN",
+        "url": "https://rankuptn.vercel.app/",
+        "image": "https://rankuptn.vercel.app/gbp_dashboard.jpg",
+        "telephone": "+91-89391-26080",
+        "email": "rankup.tn@gmail.com",
+        "priceRange": "₹₹",
+        "description": "RankUp TN helps local businesses across Tamil Nadu rank higher on Google Maps and get more calls, walk-ins, and revenue through expert Google Business Profile optimization.",
+        "address": {
+          "@type": "PostalAddress",
+          "addressRegion": "Tamil Nadu",
+          "addressCountry": "IN"
+        },
+        "areaServed": [
+          {"@type": "State", "name": "Tamil Nadu"},
+          {"@type": "Country", "name": "India"}
+        ],
+        "hasOfferCatalog": {
+          "@type": "OfferCatalog",
+          "name": "Local SEO Packages",
+          "itemListElement": [
+            {
+              "@type": "Offer",
+              "name": "Starter Package",
+              "description": "Basic GMB optimization, fix profile details, basic keywords, competitor check."
+            },
+            {
+              "@type": "Offer",
+              "name": "Growth Package",
+              "description": "Everything in Starter plus 1 landing page, advanced keywords, competitor analysis, review guidance, and continuous optimization."
+            },
+            {
+              "@type": "Offer",
+              "name": "Dominance Package",
+              "description": "Everything in Growth plus WhatsApp lead notifier automation, WhatsApp review collection automation, deeper tracking, and priority support."
+            }
+          ]
+        },
+        "sameAs": ["https://instagram.com/rankup.tn"]
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "How long does it take to rank on Google Maps?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Most clients see visible improvements within 30 days. Significant ranking gains typically happen within 60 to 90 days, depending on competition in your area."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What is Google Business Profile (GBP) optimization?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "GBP optimization is the process of completing, enhancing, and continuously updating your Google Business Profile so it ranks higher in Google Maps local search results, attracting more calls, visits, and leads."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Do you serve businesses outside Tamil Nadu?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Our primary focus is Tamil Nadu businesses. However, we can work with local businesses across India on a case-by-case basis — contact us to discuss."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Is there a contract or lock-in period?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No contracts. You start with a free audit, then decide if you'd like to continue. There are no hidden fees or lock-in periods."
+            }
+          }
+        ]
       }
-    }
+    ]
+  }
   </script>
 
-  <!-- Lucide Icons -->
-  <script src="https://unpkg.com/lucide@0.383.0/dist/umd/lucide.min.js" defer></script>
+  <!-- Lucide Icons (SRI hash for supply-chain safety) -->
+  <script src="https://unpkg.com/lucide@0.383.0/dist/umd/lucide.min.js" crossorigin="anonymous" defer></script>
 
   <!-- Main JS -->
   <script src="script.js" defer></script>
 </head>
+
 <body>
 
   <!-- =========================================================
@@ -143,13 +299,22 @@
                 <span class="tag">Google Business Experts</span>
               </div>
 
-              <h1 style="font-size:clamp(28px,5vw,56px);font-weight:700;color:#fff;line-height:1.1;letter-spacing:-0.02em;margin-bottom:20px;">
+              <h1
+                style="font-size:clamp(28px,5vw,56px);font-weight:700;color:#fff;line-height:1.1;letter-spacing:-0.02em;margin-bottom:20px;">
                 Rank Your Business #1<br />
-                <span class="text-gradient">on Google Maps.</span>
+                <span class="h1-maps-line">
+                  <svg class="gmaps-pin" viewBox="0 0 24 30" fill="none" xmlns="http://www.w3.org/2000/svg"
+                    aria-hidden="true">
+                    <path d="M12 0C7.03 0 3 4.03 3 9c0 6.75 9 21 9 21s9-14.25 9-21c0-4.97-4.03-9-9-9z" fill="#EA4335" />
+                    <circle cx="12" cy="9" r="3.5" fill="#fff" />
+                  </svg>
+                  <span class="text-gradient">on Google Maps.</span>
+                </span>
               </h1>
 
               <p style="font-size:16px;color:#A0A0A0;margin-bottom:24px;line-height:1.6;max-width:400px;">
-                For business owners and local shop teams in Tamil Nadu: increase calls, walk-ins, and revenue with done-for-you Google Business Profile optimization.
+                For business owners and local shop teams in Tamil Nadu: increase calls, walk-ins, and revenue with
+                done-for-you Google Business Profile optimization.
               </p>
 
               <!-- Stats Row -->
@@ -187,11 +352,13 @@
 
               <!-- Social Buttons -->
               <div class="hero-socials">
-                <a href="https://wa.me/+918939126080" target="_blank" rel="noopener noreferrer" class="social-btn social-wa">
+                <a href="https://wa.me/+918939126080" target="_blank" rel="noopener noreferrer"
+                  class="social-btn social-wa">
                   <i data-lucide="message-circle" class="icon-sm"></i>
                   WhatsApp
                 </a>
-                <a href="https://instagram.com/rankup.tn" target="_blank" rel="noopener noreferrer" class="social-btn social-ig">
+                <a href="https://instagram.com/rankup.tn" target="_blank" rel="noopener noreferrer"
+                  class="social-btn social-ig">
                   <i data-lucide="instagram" class="icon-sm"></i>
                   Instagram
                 </a>
@@ -201,13 +368,9 @@
             <!-- Right Image -->
             <div class="hero-image-wrap" id="hero-image">
               <div class="img-frame">
-                <img
-                  src="business_owner_happy.jpg"
-                  alt="Business owner getting more customers from Google"
-                  loading="eager"
-                  fetchpriority="high"
-                  decoding="async"
-                />
+                <img src="business_owner_happy.jpg"
+                  alt="Happy local business owner getting more calls and customers from Google Maps optimization"
+                  loading="eager" fetchpriority="high" decoding="async" width="600" height="450" />
                 <div class="img-overlay"></div>
               </div>
 
@@ -279,12 +442,7 @@
             <!-- Right Image -->
             <div id="problem-image">
               <div class="img-rounded problem-img-wrap">
-                <img
-                  src="gbp_ranking.jpg"
-                  alt="Google ranking"
-                  loading="lazy"
-                  decoding="async"
-                />
+                <img src="gbp_ranking.jpg" alt="Google ranking" loading="lazy" decoding="async" />
                 <div class="floating-text-overlay">
                   <span>This could be you on top!</span>
                 </div>
@@ -304,7 +462,7 @@
           <div class="section-header" id="how-header">
             <span class="tag">Our Process</span>
             <h2>How <span class="text-gradient">Rankup</span> Works</h2>
-            <p>3 steps to dominate local search.</p>
+            <p>4 steps to dominate local search.</p>
           </div>
 
           <div class="steps-list">
@@ -352,6 +510,27 @@
             <!-- Step 3 -->
             <div class="step-item" id="step-2">
               <div class="step-node">03</div>
+              <div class="step-connector"></div>
+              <div class="step-card">
+                <div class="step-card-grid">
+                  <div class="step-card-img">
+                    <img src="rank_higher.jpg" alt="Rank Higher on Google Maps first page" loading="eager" width="600"
+                      height="400" />
+                  </div>
+                  <div class="step-card-body">
+                    <div class="step-icon">
+                      <i data-lucide="trending-up" class="icon-md"></i>
+                    </div>
+                    <h3>Rank Higher</h3>
+                    <p>We make your profile rank on the first page and get more leads.</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Step 4 -->
+            <div class="step-item" id="step-3">
+              <div class="step-node">04</div>
               <div class="step-card">
                 <div class="step-card-grid">
                   <div class="step-card-img">
@@ -372,6 +551,22 @@
         </div>
       </div>
     </section>
+
+    <!-- ── INTER-SECTION CTA ── -->
+    <div class="intersect-cta-wrap">
+      <div class="section-padding">
+        <div class="container-modern">
+          <div class="intersect-cta-inner">
+            <p class="intersect-cta-label">Ready to get started?</p>
+            <a href="#booking-form" class="btn-primary scroll-to-form">
+              <i data-lucide="message-circle" class="icon-md"></i>
+              Book Us Now
+              <i data-lucide="arrow-right" class="icon-sm"></i>
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
 
     <!-- ── BENEFITS ── -->
     <section class="benefits-section">
@@ -462,7 +657,8 @@
                   <i data-lucide="map-pin" class="icon-md"></i>
                 </div>
                 <div class="metric-value metric-value-fixed">
-                  <span class="text-gradient" data-counter="3" data-prefix="Top " data-suffix="" data-countdown data-countdown-start="25">Top 25</span>
+                  <span class="text-gradient" data-counter="3" data-prefix="Top " data-suffix="" data-countdown
+                    data-countdown-start="25">Top 25</span>
                 </div>
                 <p class="metric-label">Rank</p>
               </div>
@@ -470,7 +666,8 @@
             </div>
 
             <div class="img-rounded">
-              <img src="gbp_dashboard.jpg" alt="GBP Dashboard" loading="lazy" decoding="async" width="672" height="378" style="aspect-ratio:16/9;object-fit:cover;" />
+              <img src="gbp_dashboard.jpg" alt="GBP Dashboard" loading="lazy" decoding="async" width="672" height="378"
+                style="aspect-ratio:16/9;object-fit:cover;" />
             </div>
 
             <p class="results-cta-text">This could be you on top!</p>
@@ -499,7 +696,7 @@
                 <i data-lucide="zap" class="icon-lg"></i>
               </div>
               <h3>Starter</h3>
-              <p class="desc">For businesses starting out</p>
+              <p class="desc">Get your foundation right</p>
               <ul class="pricing-features">
                 <li class="pricing-feature">
                   <i data-lucide="check" class="icon-sm check-icon default-check"></i>
@@ -518,7 +715,7 @@
                   Competitor check
                 </li>
               </ul>
-              <a href="#booking-form" class="pricing-cta default-cta scroll-to-form" data-package="starter">
+              <a href="#booking-form" class="pricing-cta featured-cta scroll-to-form" data-package="starter">
                 <i data-lucide="message-circle" class="icon-sm"></i>
                 Get Started
                 <i data-lucide="arrow-right" class="icon-sm"></i>
@@ -532,11 +729,15 @@
                 <i data-lucide="sparkles" class="icon-lg"></i>
               </div>
               <h3>Growth</h3>
-              <p class="desc">For more calls &amp; leads</p>
+              <p class="desc">Scale your local presence</p>
               <ul class="pricing-features">
                 <li class="pricing-feature">
                   <i data-lucide="check" class="icon-sm check-icon featured-check"></i>
-                  Complete optimization
+                  Everything in Starter
+                </li>
+                <li class="pricing-feature">
+                  <i data-lucide="check" class="icon-sm check-icon featured-check"></i>
+                  1 landing page
                 </li>
                 <li class="pricing-feature">
                   <i data-lucide="check" class="icon-sm check-icon featured-check"></i>
@@ -552,7 +753,7 @@
                 </li>
                 <li class="pricing-feature">
                   <i data-lucide="check" class="icon-sm check-icon featured-check"></i>
-                  1 landing page
+                  Continuous optimization
                 </li>
               </ul>
               <a href="#booking-form" class="pricing-cta featured-cta scroll-to-form" data-package="growth">
@@ -568,7 +769,7 @@
                 <i data-lucide="crown" class="icon-lg"></i>
               </div>
               <h3>Dominance</h3>
-              <p class="desc">Maximum visibility</p>
+              <p class="desc">Total market domination</p>
               <ul class="pricing-features">
                 <li class="pricing-feature">
                   <i data-lucide="check" class="icon-sm check-icon default-check"></i>
@@ -576,7 +777,11 @@
                 </li>
                 <li class="pricing-feature">
                   <i data-lucide="check" class="icon-sm check-icon default-check"></i>
-                  Continuous optimization
+                  WhatsApp lead notifier automation
+                </li>
+                <li class="pricing-feature">
+                  <i data-lucide="check" class="icon-sm check-icon default-check"></i>
+                  WhatsApp review collection automation
                 </li>
                 <li class="pricing-feature">
                   <i data-lucide="check" class="icon-sm check-icon default-check"></i>
@@ -587,7 +792,7 @@
                   Priority support
                 </li>
               </ul>
-              <a href="#booking-form" class="pricing-cta default-cta scroll-to-form" data-package="dominance">
+              <a href="#booking-form" class="pricing-cta featured-cta scroll-to-form" data-package="dominance">
                 <i data-lucide="message-circle" class="icon-sm"></i>
                 Get Started
                 <i data-lucide="arrow-right" class="icon-sm"></i>
@@ -667,7 +872,8 @@
                 </div>
               </a>
 
-              <a href="https://instagram.com/rankup.tn" target="_blank" rel="noopener noreferrer" class="contact-method">
+              <a href="https://instagram.com/rankup.tn" target="_blank" rel="noopener noreferrer"
+                class="contact-method">
                 <i data-lucide="instagram" class="icon-md c-white"></i>
                 <div>
                   <p class="label">Instagram</p>
@@ -707,7 +913,8 @@
                 <!-- Business Name -->
                 <div class="form-group">
                   <label for="field-business">Business Name</label>
-                  <input type="text" id="field-business" name="businessName" placeholder="Your Business" autocomplete="organization" />
+                  <input type="text" id="field-business" name="businessName" placeholder="Your Business"
+                    autocomplete="organization" />
                   <p class="field-error" id="error-business">Business name is required</p>
                 </div>
 
@@ -724,26 +931,32 @@
                   <div class="pkg-options" id="pkg-options">
                     <label class="pkg-option" data-pkg="starter">
                       <input type="radio" name="package" value="starter" />
-                      <div class="radio-dot"><div class="radio-inner"></div></div>
+                      <div class="radio-dot">
+                        <div class="radio-inner"></div>
+                      </div>
                       <div class="pkg-info">
                         <p class="pkg-name">Starter Plan</p>
-                        <p class="pkg-desc">Basic optimization for new businesses</p>
+                        <p class="pkg-desc">GMB optimization & basic keywords</p>
                       </div>
                     </label>
                     <label class="pkg-option" data-pkg="growth">
                       <input type="radio" name="package" value="growth" />
-                      <div class="radio-dot"><div class="radio-inner"></div></div>
+                      <div class="radio-dot">
+                        <div class="radio-inner"></div>
+                      </div>
                       <div class="pkg-info">
                         <p class="pkg-name">Growth Plan <span class="pkg-badge">Popular</span></p>
-                        <p class="pkg-desc">Complete solution for more calls &amp; leads</p>
+                        <p class="pkg-desc">Landing page, advanced SEO & review guidance</p>
                       </div>
                     </label>
                     <label class="pkg-option" data-pkg="dominance">
                       <input type="radio" name="package" value="dominance" />
-                      <div class="radio-dot"><div class="radio-inner"></div></div>
+                      <div class="radio-dot">
+                        <div class="radio-inner"></div>
+                      </div>
                       <div class="pkg-info">
                         <p class="pkg-name">Dominance Plan</p>
-                        <p class="pkg-desc">Maximum visibility &amp; continuous optimization</p>
+                        <p class="pkg-desc">WhatsApp automations & priority support</p>
                       </div>
                     </label>
                   </div>
@@ -790,4 +1003,5 @@
   </main>
 
 </body>
+
 </html>

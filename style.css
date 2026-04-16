@@ -296,6 +296,9 @@ button { cursor: pointer; border: none; background: none; font-family: inherit; 
   border-color: rgba(255,255,255,0.2);
 }
 
+/* When drawer is open, hide the hamburger entirely so there's no double button */
+body.menu-open .hamburger { opacity: 0; pointer-events: none; }
+
 @media (min-width: 1024px) {
   .hamburger { display: none; }
 }
@@ -322,7 +325,7 @@ button { cursor: pointer; border: none; background: none; font-family: inherit; 
   top: 0;
   bottom: 0;
   right: 0;
-  z-index: 40;
+  z-index: 100;
   width: 300px;
   max-width: 85vw;
   transform: translateX(100%);
@@ -345,20 +348,21 @@ button { cursor: pointer; border: none; background: none; font-family: inherit; 
 
 .drawer-close {
   position: absolute;
-  top: 16px;
-  right: 16px;
-  width: 40px;
-  height: 40px;
+  top: 20px;
+  right: 20px;
+  width: 44px;
+  height: 44px;
   display: flex;
   align-items: center;
   justify-content: center;
-  color: #888;
-  background: rgba(255,255,255,0.05);
-  border: 1px solid rgba(255,255,255,0.08);
-  border-radius: 10px;
+  color: #ccc;
+  background: rgba(255,255,255,0.08);
+  border: 1px solid rgba(255,255,255,0.12);
+  border-radius: 12px;
   transition: color 0.2s, background 0.2s;
+  z-index: 10;
 }
-.drawer-close:hover { color: #fff; background: rgba(255,255,255,0.1); }
+.drawer-close:hover { color: #fff; background: rgba(255,255,255,0.15); }
 
 .drawer-links {
   display: flex;
@@ -454,7 +458,7 @@ button { cursor: pointer; border: none; background: none; font-family: inherit; 
 .overlay {
   position: fixed;
   inset: 0;
-  z-index: 30;
+  z-index: 95;
   background: rgba(0,0,0,0.5);
   opacity: 0;
   pointer-events: none;
@@ -514,6 +518,32 @@ button { cursor: pointer; border: none; background: none; font-family: inherit; 
   }
 }
 
+/* ── Mobile Hero H1 Enhancement ── */
+@media (max-width: 639px) {
+  #hero-content h1 {
+    font-size: 36px !important;
+    line-height: 1.15 !important;
+    letter-spacing: -0.025em !important;
+    text-shadow: 0 0 40px rgba(255, 87, 34, 0.18);
+  }
+}
+
+/* ── Google Maps pin inline in H1 ── */
+.h1-maps-line {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.18em;
+}
+
+.gmaps-pin {
+  width: auto;
+  height: 0.82em;
+  flex-shrink: 0;
+  vertical-align: middle;
+  margin-bottom: 0.1em;
+  filter: drop-shadow(0 2px 6px rgba(234, 67, 53, 0.45));
+}
+
 .hero-stats {
   display: flex;
   flex-wrap: wrap;
@@ -569,18 +599,20 @@ button { cursor: pointer; border: none; background: none; font-family: inherit; 
 }
 
 .social-wa {
-  background: rgba(37, 211, 102, 0.1);
+  background: rgba(37, 211, 102, 0.15);
   color: #25D366;
-  border: 1px solid rgba(37, 211, 102, 0.3);
+  border: 1px solid rgba(37, 211, 102, 0.45);
+  font-weight: 600;
 }
-.social-wa:hover { background: rgba(37, 211, 102, 0.2); }
+.social-wa:hover { background: rgba(37, 211, 102, 0.28); }
 
 .social-ig {
-  background: rgba(131, 58, 180, 0.07);
-  color: #fff;
-  border: 1px solid rgba(255,255,255,0.2);
+  background: rgba(255, 255, 255, 0.07);
+  color: #e8e8e8;
+  border: 1px solid rgba(255,255,255,0.25);
+  font-weight: 600;
 }
-.social-ig:hover { background: rgba(255,255,255,0.05); }
+.social-ig:hover { background: rgba(255,255,255,0.12); }
 
 /* Hero Image */
 .hero-image-wrap {
@@ -868,10 +900,11 @@ section {
 
 .step-card-img {
   height: 160px;
+  overflow: hidden;
 }
 
 @media (min-width: 768px) {
-  .step-card-img { height: auto; }
+  .step-card-img { height: 220px; }
 }
 
 .step-card-img img {
@@ -880,6 +913,40 @@ section {
   object-fit: cover;
 }
 
+/* ── Inter-section CTA (between Our Process & Benefits) ── */
+.intersect-cta-wrap {
+  background: #0F0F0F;
+  padding: 0 0 28px;
+}
+
+@media (min-width: 1024px) {
+  .intersect-cta-wrap { padding: 0 0 48px; }
+}
+
+.intersect-cta-inner {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 16px;
+  padding: 28px 24px;
+  background: linear-gradient(135deg, rgba(255,87,34,0.06) 0%, rgba(255,138,101,0.04) 100%);
+  border: 1px solid rgba(255,87,34,0.18);
+  border-radius: 20px;
+  text-align: center;
+}
+
+@media (min-width: 640px) {
+  .intersect-cta-inner { flex-direction: row; justify-content: center; gap: 24px; }
+}
+
+.intersect-cta-label {
+  font-size: 16px;
+  font-weight: 600;
+  color: #ccc;
+  letter-spacing: 0.01em;
+}
+
+/* ── Step card body ── */
 .step-card-body {
   padding: 20px;
 }
@@ -1145,18 +1212,27 @@ section {
 }
 
 .pricing-cta.default-cta {
-  background: #0F0F0F;
-  border: 1px solid #2A2A2A;
+  background: #FF5722;
   color: #fff;
+  border: none;
 }
-.pricing-cta.default-cta:hover { border-color: rgba(255, 87, 34, 0.5); }
+.pricing-cta.default-cta:hover {
+  background: #E64A19;
+  box-shadow: 0 6px 20px rgba(255,87,34,0.3);
+  transform: translateY(-1px);
+}
 
 .pricing-cta.featured-cta {
   background: #FF5722;
   color: #fff;
   border: none;
+  box-shadow: 0 4px 12px rgba(255,87,34,0.25);
 }
-.pricing-cta.featured-cta:hover { background: #E64A19; }
+.pricing-cta.featured-cta:hover {
+  background: #E64A19;
+  box-shadow: 0 6px 20px rgba(255,87,34,0.4);
+  transform: translateY(-1px);
+}
 
 /* ============================================================
    Final CTA Section
@@ -1404,75 +1480,93 @@ section {
 
 .field-error.visible { display: block; }
 
+/* ── Package options — redesigned card style ── */
 .pkg-options {
   display: flex;
   flex-direction: column;
-  gap: 8px;
+  gap: 10px;
 }
 
 .pkg-option {
   display: flex;
   align-items: center;
-  gap: 12px;
-  padding: 12px;
+  gap: 14px;
+  padding: 14px 16px;
   border: 1px solid #2A2A2A;
-  border-radius: 12px;
+  border-radius: 14px;
   cursor: pointer;
-  background: #0F0F0F;
-  transition: border-color 0.2s, background 0.2s;
+  background: #111;
+  transition: border-color 0.2s, background 0.2s, box-shadow 0.2s;
+  position: relative;
+}
+
+.pkg-option:hover {
+  border-color: rgba(255, 87, 34, 0.35);
+  background: rgba(255, 87, 34, 0.04);
 }
 
 .pkg-option.selected {
   border-color: #FF5722;
-  background: rgba(255, 87, 34, 0.1);
+  background: rgba(255, 87, 34, 0.08);
+  box-shadow: 0 0 0 2px rgba(255,87,34,0.15);
 }
 
 .pkg-option input[type="radio"] { display: none; }
 
+/* Custom radio ring */
 .radio-dot {
-  width: 16px;
-  height: 16px;
+  width: 20px;
+  height: 20px;
   border-radius: 50%;
-  border: 2px solid #666;
+  border: 2px solid #444;
   display: flex;
   align-items: center;
   justify-content: center;
   flex-shrink: 0;
+  transition: border-color 0.2s;
 }
 
-.pkg-option.selected .radio-dot { border-color: #FF5722; }
+.pkg-option.selected .radio-dot {
+  border-color: #FF5722;
+  background: rgba(255,87,34,0.1);
+}
 
 .radio-inner {
-  width: 8px;
-  height: 8px;
+  width: 9px;
+  height: 9px;
   border-radius: 50%;
   background: #FF5722;
   display: none;
+  box-shadow: 0 0 6px rgba(255,87,34,0.6);
 }
 
 .pkg-option.selected .radio-inner { display: block; }
 
 .pkg-name {
   font-size: 14px;
-  font-weight: 500;
+  font-weight: 600;
   color: #fff;
   display: flex;
   align-items: center;
   gap: 8px;
+  line-height: 1.3;
 }
 
 .pkg-badge {
-  padding: 2px 6px;
-  background: #FF5722;
+  padding: 2px 8px;
+  background: linear-gradient(135deg, #FF5722, #FF7043);
   color: #fff;
   font-size: 10px;
   font-weight: 700;
-  border-radius: 4px;
+  border-radius: 6px;
+  letter-spacing: 0.04em;
 }
 
 .pkg-desc {
   font-size: 12px;
-  color: #666;
+  color: #888;
+  margin-top: 2px;
+  line-height: 1.4;
 }
 
 .submit-btn {

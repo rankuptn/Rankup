@@ -3,4 +3,4 @@ Allow: /
 
 Disallow: /form.html
 
-Sitemap: https://www.rankup.local/sitemap.xml
+Sitemap: https://rankuptn.vercel.app/sitemap.xml

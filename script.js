@@ -15,7 +15,7 @@ const isHomePage = !isFormPage;
 function initReveal() {
   const revealIds = [
     'hero-content', 'hero-image', 'problem-content', 'problem-image', 'how-header',
-    'step-0', 'step-1', 'step-2', 'benefits-header', 'benefit-0', 'benefit-1',
+    'step-0', 'step-1', 'step-2', 'step-3', 'benefits-header', 'benefit-0', 'benefit-1',
     'benefit-2', 'benefit-3', 'proof-content', 'pricing-header', 'pricing-0',
     'pricing-1', 'pricing-2', 'finalcta-content', 'contact-content',
   ];
@@ -77,6 +77,7 @@ function initNavigation() {
     drawer.classList.add('open');
     overlay.classList.add('visible');
     document.body.style.overflow = 'hidden';
+    document.body.classList.add('menu-open');
   }
 
   function closeMenu() {
@@ -85,6 +86,7 @@ function initNavigation() {
     drawer.classList.remove('open');
     overlay.classList.remove('visible');
     document.body.style.overflow = '';
+    document.body.classList.remove('menu-open');
   }
 
   hamburger.addEventListener('click', () => {
